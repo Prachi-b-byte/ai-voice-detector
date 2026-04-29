@@ -1,0 +1,7 @@
+{
+  "name": "VoxGuard Mobile",
+  "description": "Mobile-first AI Voice Detection utility.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
